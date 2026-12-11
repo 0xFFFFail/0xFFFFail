@@ -4,6 +4,8 @@ Independent researcher · computer vision and machine learning · Newcastle Univ
 
 **Contact:** rashadbasharat@gmail.com
 
+**ORCID:** [0009-0006-0888-7365](https://orcid.org/0009-0006-0888-7365)
+
 ## Research
 
 - **Frozen Features for Image Quality Assessment: What Minimal Training Buys and Where It Stops** (2026).
