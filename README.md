@@ -9,6 +9,6 @@ Independent researcher · computer vision and machine learning · Newcastle Univ
 ## Research
 
 - **Frozen Features for Image Quality Assessment: What Minimal Training Buys and Where It Stops** (2026).
-  Preprint on Zenodo (DOI to follow).
+  Preprint, Zenodo. [doi:10.5281/zenodo.25097641](https://doi.org/10.5281/zenodo.25097641)
   A closed-form reader on three depths of a frozen SigLIP2 encoder scores image quality above published
   fine-tuned VLMs on KonIQ-10k, with every step runnable on a CPU.
